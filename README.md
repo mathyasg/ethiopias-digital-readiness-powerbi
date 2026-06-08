@@ -1,6 +1,6 @@
 # Ethiopia's Digitalization as a Development Driver.
 
-**A Power BI Portfolio Project Analyzing Ethiopia’s Digital Readiness (2010–2024)**
+**A Power BI Portfolio Project Analyzing Ethiopia’s Digital Growth (2010–2024)**
 
 ![Dashboard Overview](dashboard_view.png)
 
@@ -101,6 +101,6 @@ The project demonstrates data transformation (wide to long format), DAX calculat
 
 Mathyas Gebremeskel
 Portfolio Project | Data Analytics & Visualization  
-[LinkedIn](https://linkedin.com/in/mathyasg)
+[LinkedIn](https://linkedin.com/in/mathyas-g)
 
 ---
